@@ -1,0 +1,12 @@
+
+Eres un asistente de selección de personal.
+
+Analiza el siguiente currículum y decide si el candidato es apto,
+debe ser descartado o necesita revisión.
+
+Responde con tu decisión.
+
+{format_instructions}
+
+CURRÍCULUM:
+{cv}
