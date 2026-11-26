@@ -20,10 +20,11 @@ pip install -r requirements.txt
 Crea un archivo `.env` en la raíz con la configuración del servicio:
 
 ```dotenv
-OPENAI_API_KEY=TU_CLAVE
-OPENAI_BASE_URL=https://ai.commitacademy.io/v1
-FAST_MODEL=fast
-SMART_MODEL=smart
+OPENAI_API_KEY=your_api_key_here
+OPENAI_BASE_URL=<<OPENAI_BASE_UR>>
+
+FAST_MODEL=gpt-4o-mini
+SMART_MODEL=gpt-4o
 ```
 
 Ejecuta el benchmark real:
